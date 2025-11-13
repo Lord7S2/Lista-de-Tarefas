@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background: hsl(257, 17%, 75%);
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+#input-tarefa {
+    padding: 8px;
+    width: 250px;
+    font-size: 16px;
+}
+
+#botao-enviar {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+#lista-tarefas li {
+    font-size: 18px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.concluida {
+    text-decoration: line-through;
+    color: #0dc919;
+}
